@@ -1,6 +1,6 @@
 <div align="center">
 
-#II cse MATHANRAJ S.
+# MATHANRAJ S II CSE.
 
 ---
 
